@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hairguy30-coder.github.io/book-with-better-lighting/sitemap.xml
